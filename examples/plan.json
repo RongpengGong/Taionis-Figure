@@ -1,0 +1,44 @@
+{
+  "columns": 2,
+  "width_mm": 184,
+  "height_mm": 87,
+  "dpi": 300,
+  "panels": [
+    {
+      "kind": "line",
+      "title": "Temperature by time of day",
+      "x": "Hour",
+      "y": [
+        "North",
+        "South"
+      ],
+      "errors": {
+        "North": "North_SE",
+        "South": "South_SE"
+      },
+      "xlabel": "Hour of day",
+      "ylabel": "Temperature (\u00b0C)"
+    },
+    {
+      "kind": "bar",
+      "title": "Reported standard errors",
+      "x": "Hour",
+      "y": [
+        "North_SE",
+        "South_SE"
+      ],
+      "labels": {
+        "North_SE": "North",
+        "South_SE": "South"
+      },
+      "xlabel": "Hour of day",
+      "ylabel": "Standard error (\u00b0C)"
+    }
+  ],
+  "style": {
+    "palette": [
+      "#167C87",
+      "#C45037"
+    ]
+  }
+}

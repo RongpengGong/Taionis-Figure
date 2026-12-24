@@ -1,0 +1,8 @@
+interface:
+  display_name: "Taionis Figure · 太元"
+  short_description: "学习参考图的科研绘图风格，用原始数据生成可复现的多面板图"
+  default_prompt: "使用 $taionis-figure，从参考图提取风格，用我的原始数据绘图，交付 PDF、SVG 和复现脚本。"
+  brand_color: "#1B54E8"
+  icon_large: "./assets/taionis-logo.png"
+policy:
+  allow_implicit_invocation: true
